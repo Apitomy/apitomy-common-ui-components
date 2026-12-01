@@ -1,6 +1,12 @@
 import React, { FunctionComponent, useState } from "react";
-import { Divider, MenuToggle, MenuToggleElement, Select, SelectOption } from "@patternfly/react-core";
-import { SelectPopperProps } from "@patternfly/react-core/src/components/Select/Select.tsx";
+import {
+    Divider,
+    MenuToggle,
+    MenuToggleElement,
+    Select,
+    SelectOption,
+    SelectPopperProps
+} from "@patternfly/react-core";
 
 
 /**

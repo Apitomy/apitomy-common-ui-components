@@ -89,7 +89,7 @@ export const ResponsiveTable = <TRow, TCol>({
    * resize the columns on a rAF loop to render the table at 60fps
    * @param width
    */
-    const onResize = ({ width }: { width: number | undefined }) => {
+    const onResize = ({ width }: { width?: number }) => {
         if (animationHandle) {
             cancelAnimationFrame(animationHandle);
         }

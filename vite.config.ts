@@ -9,16 +9,14 @@ export default defineConfig({
         react(),
         dts({
             include: ["lib"],
-            tsconfigPath: "./tsconfig-build.json",
-            skipDiagnostics: false,
-            logDiagnostics: false
+            tsconfigPath: "./tsconfig-build.json"
         })
     ],
     build: {
         copyPublicDir: false,
         lib: {
             fileName: "main",
-            entry: resolve(__dirname, "lib/main.ts"),
+            entry: resolve(import.meta.dirname, "lib/main.ts"),
             formats: ["es"]
         },
         rollupOptions: {
