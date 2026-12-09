@@ -36,7 +36,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Notify
-        uses: Apicurio/apicurio-github-actions/notify-slack@bd19cbe33797325a571cd7ffd58f639b62e128a2 # v2.4.0
+        uses: Apicurio/apicurio-github-actions/notify-slack@510645ad04a4cd64c6e6f14390b60b628ac51ce8 # v3.0.0
         with:
           level: general
           text: ":x: ${{ github.repository }}: ${{ github.workflow }} failed on ${{ github.ref_name }} at ${{ github.sha }}"
