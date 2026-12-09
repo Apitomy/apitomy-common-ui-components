@@ -60,7 +60,7 @@ jobs:
       # Slack: success to the general channel, failure to the important one.
       - name: Notify
         if: ${{ !cancelled() }}
-        uses: Apicurio/apicurio-github-actions/notify-slack@bd19cbe33797325a571cd7ffd58f639b62e128a2 # v2.4.0
+        uses: Apicurio/apicurio-github-actions/notify-slack@510645ad04a4cd64c6e6f14390b60b628ac51ce8 # v3.0.0
         with:
           level: ${{ job.status == 'success' && 'general' || 'important' }}
           text: "${{ job.status == 'success' && format(':package: {0}: {1} published {2}', github.repository, github.workflow, steps.version.outputs.release-version) || format(':x: {0}: {1} failed for {2}', github.repository, github.workflow, steps.version.outputs.release-version) }}"
